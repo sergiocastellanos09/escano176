@@ -87,6 +87,8 @@
       <div class="addp" id="addp" hidden><select id="addsel" aria-label="Añadir partido"></select><button class="btn" id="addbtn" type="button">Añadir</button></div>
       <div class="actions">
         <button class="btn primary" id="copy" type="button">Copiar enlace a esta combinación</button>
+        <button class="btn" id="wa" type="button">Compartir por WhatsApp</button>
+        <button class="btn" id="tw" type="button">Compartir en X</button>
         <button class="btn" id="reset" type="button">Reiniciar</button>
       </div>
       <p class="small mute" id="copied" aria-live="polite"></p>
@@ -260,6 +262,9 @@ $('addbtn').addEventListener('click', () => {
   const el = $('rows').querySelector('input[data-seats="' + CSS.escape(n) + '"]'); if (el) el.focus();
 });
 $('reset').addEventListener('click', () => { parties = base.map(p => Object.assign({}, p)); Object.keys(vote).forEach(k => vote[k] = 'no'); renderRows(); update(); });
+const shareText = () => { const t = $('verdict') ? $('verdict').textContent.trim() : ''; return 'Mi pacto en el pactómetro de Escaño 176' + (t ? ': ' + t : '') + ' '; };
+$('wa').addEventListener('click', () => window.open('https://wa.me/?text=' + encodeURIComponent(shareText() + location.href), '_blank', 'noopener'));
+$('tw').addEventListener('click', () => window.open('https://x.com/intent/post?text=' + encodeURIComponent(shareText()) + '&url=' + encodeURIComponent(location.href), '_blank', 'noopener'));
 $('copy').addEventListener('click', async () => {
   try { await navigator.clipboard.writeText(location.href); $('copied').textContent = 'Enlace copiado.'; }
   catch (e) { $('copied').textContent = 'Copia este enlace: ' + location.href; }
