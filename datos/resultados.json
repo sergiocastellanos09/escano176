@@ -1,7 +1,7 @@
 {
  "status": "pending",
  "label": "Congreso tras las elecciones de 2023",
- "note": "Composición salida del 23J. La noche del 29N este gráfico mostrará el escrutinio provisional.",
+ "note": "Composición salida del 23J. En cuanto Interior publique el escrutinio provisional, este gráfico mostrará los datos oficiales del 29N.",
  "counted": null,
  "turnout": null,
  "turnoutPrev": null,
@@ -87,5 +87,5 @@
  ],
  "source": "Ministerio del Interior",
  "sourceUrl": "https://29neleccionesgenerales.es",
- "siteUpdated": "2026-11-29T19:30:00+01:00"
+ "siteUpdated": "2026-11-29T20:45:00+01:00"
 }
