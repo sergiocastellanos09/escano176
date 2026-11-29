@@ -1,91 +1,91 @@
 {
- "status": "pending",
- "label": "Congreso tras las elecciones de 2023",
- "note": "Composición salida del 23J. En cuanto Interior publique el escrutinio provisional, este gráfico mostrará los datos oficiales del 29N.",
- "counted": null,
+ "status": "provisional",
+ "label": "Escrutinio provisional del 29N",
+ "note": "Datos del Ministerio del Interior con el 7,95 % escrutado, recogidos por El Constitucional. Recuento muy inicial: el reparto cambiará. Quedan escaños sin asignar en esta fase.",
+ "counted": 7.95,
  "turnout": null,
- "turnoutPrev": null,
- "updated": null,
+ "turnoutPrev": 66.6,
+ "updated": "2026-11-29T21:05:00+01:00",
  "parties": [
   {
-   "name": "Sumar (hoy Frente Amplio)",
-   "seats": 31,
-   "prev": null,
+   "name": "Frente Amplio",
+   "seats": 11,
+   "prev": 31,
    "pct": null,
-   "color": "#e51c55"
+   "color": "#b5297a"
   },
   {
    "name": "ERC",
-   "seats": 7,
-   "prev": null,
+   "seats": 11,
+   "prev": 7,
    "pct": null,
    "color": "#f2a900"
   },
   {
    "name": "EH Bildu",
-   "seats": 6,
-   "prev": null,
+   "seats": 8,
+   "prev": 6,
    "pct": null,
    "color": "#a7c520"
   },
   {
    "name": "BNG",
-   "seats": 1,
-   "prev": null,
+   "seats": 2,
+   "prev": 1,
    "pct": null,
    "color": "#76b3dd"
   },
   {
    "name": "PSOE",
-   "seats": 121,
-   "prev": null,
+   "seats": 116,
+   "prev": 121,
    "pct": null,
    "color": "#e30613"
   },
   {
-   "name": "PNV",
-   "seats": 5,
+   "name": "Otros",
+   "seats": 7,
    "prev": null,
+   "pct": null,
+   "color": "#9aa0a6"
+  },
+  {
+   "name": "PNV",
+   "seats": 4,
+   "prev": 5,
    "pct": null,
    "color": "#3f7a3a"
   },
   {
    "name": "Junts",
-   "seats": 7,
-   "prev": null,
+   "seats": 6,
+   "prev": 7,
    "pct": null,
    "color": "#20b2a6"
   },
   {
-   "name": "CC",
-   "seats": 1,
-   "prev": null,
-   "pct": null,
-   "color": "#e6c300"
-  },
-  {
    "name": "UPN",
    "seats": 1,
-   "prev": null,
+   "prev": 1,
    "pct": null,
    "color": "#2a52be"
   },
   {
    "name": "PP",
-   "seats": 137,
-   "prev": null,
+   "seats": 118,
+   "prev": 137,
    "pct": null,
    "color": "#1d84ce"
   },
   {
    "name": "Vox",
-   "seats": 33,
-   "prev": null,
+   "seats": 49,
+   "prev": 33,
    "pct": null,
    "color": "#5ac035"
   }
  ],
- "source": "Ministerio del Interior",
- "sourceUrl": "https://29neleccionesgenerales.es",
- "siteUpdated": "2026-11-29T20:45:00+01:00"
+ "source": "Ministerio del Interior (vía El Constitucional)",
+ "sourceUrl": "https://www.elconstitucional.es/es/resultados-elecciones-generales-2026-en-directo-escrutinio-29n-hoy_98_126.html",
+ "siteUpdated": "2026-11-29T21:10:00+01:00"
 }
