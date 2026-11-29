@@ -1,52 +1,52 @@
 {
  "status": "provisional",
  "label": "Escrutinio provisional del 29N",
- "note": "Datos del Ministerio del Interior con el 79 % escrutado, recogidos por medios. PP, PSOE, Vox, ERC y Frente Amplio, al 79 %; el resto, según el último desglose disponible (62-68 %). «Otros» agrupa los escaños sin desglosar en la fuente. Frente Amplio figura como en el recuento de Interior, sin sus confluencias territoriales.",
- "counted": 79,
- "turnout": null,
- "turnoutPrev": 66.6,
- "updated": "2026-11-29T22:30:00+01:00",
+ "note": "Datos del Ministerio del Interior con el 97,4 % escrutado, recogidos por medios. El PP incluye los escaños de UPN (en 2023, 137 + 1). «Otros» agrupa los escaños aún sin desglosar en la fuente. Frente Amplio figura como en el recuento de Interior, sin sus confluencias territoriales.",
+ "counted": 97.4,
+ "turnout": 79.6,
+ "turnoutPrev": 70.4,
+ "updated": "2026-11-29T23:30:00+01:00",
  "parties": [
   {
    "name": "Frente Amplio",
    "seats": 10,
    "prev": 31,
-   "pct": null,
+   "pct": 5.09,
    "color": "#b5297a"
   },
   {
    "name": "Adelante Andalucía",
    "seats": 4,
    "prev": null,
-   "pct": null,
+   "pct": 1.91,
    "color": "#3fa535"
   },
   {
    "name": "ERC",
    "seats": 11,
    "prev": 7,
-   "pct": null,
+   "pct": 3.03,
    "color": "#f2a900"
   },
   {
    "name": "EH Bildu",
    "seats": 7,
    "prev": 6,
-   "pct": null,
+   "pct": 1.87,
    "color": "#a7c520"
   },
   {
    "name": "BNG",
-   "seats": 2,
+   "seats": 3,
    "prev": 1,
-   "pct": null,
+   "pct": 1.01,
    "color": "#76b3dd"
   },
   {
    "name": "PSOE",
-   "seats": 117,
+   "seats": 115,
    "prev": 121,
-   "pct": null,
+   "pct": 28.88,
    "color": "#e30613"
   },
   {
@@ -60,39 +60,39 @@
    "name": "PNV",
    "seats": 3,
    "prev": 5,
-   "pct": null,
+   "pct": 0.92,
    "color": "#3f7a3a"
   },
   {
    "name": "Junts",
    "seats": 5,
    "prev": 7,
-   "pct": null,
+   "pct": 1.53,
    "color": "#20b2a6"
   },
   {
-   "name": "UPN",
+   "name": "CC",
    "seats": 2,
    "prev": 1,
-   "pct": null,
-   "color": "#2a52be"
+   "pct": 0.41,
+   "color": "#e6c300"
   },
   {
    "name": "PP",
    "seats": 133,
-   "prev": 137,
-   "pct": null,
+   "prev": 138,
+   "pct": 32.54,
    "color": "#1d84ce"
   },
   {
    "name": "Vox",
-   "seats": 51,
+   "seats": 52,
    "prev": 33,
-   "pct": null,
+   "pct": 16.05,
    "color": "#5ac035"
   }
  ],
- "source": "Ministerio del Interior (vía The Objective y 29n.voto)",
- "sourceUrl": "https://theobjective.com/espana/politica/2026-11-29/eleccions-generales-29-n-directo-urnas-gobierno/directo/",
- "siteUpdated": "2026-11-29T22:35:00+01:00"
+ "source": "Ministerio del Interior (vía DatosClaros, Diari de Tarragona y Demócrata)",
+ "sourceUrl": "https://www.diaridetarragona.com/espana/276855/sigue-directo-toda-jornada-electoral-29-n-participacion-sondeos-resultados.html",
+ "siteUpdated": "2026-11-29T23:50:00+01:00"
 }
