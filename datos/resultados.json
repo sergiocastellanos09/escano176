@@ -1,91 +1,91 @@
 {
  "status": "provisional",
  "label": "Escrutinio provisional del 29N",
- "note": "Datos del Ministerio del Interior con el 7,95 % escrutado, recogidos por El Constitucional. Recuento muy inicial: el reparto cambiará. Quedan escaños sin asignar en esta fase.",
- "counted": 7.95,
+ "note": "Datos del Ministerio del Interior con el 20,7 % escrutado, recogidos por medios. «Otros» agrupa los escaños aún sin desglosar en la fuente (BNG, CC, Compromís, Comuns y demás). Frente Amplio figura como en el recuento de Interior, sin sus confluencias territoriales.",
+ "counted": 20.7,
  "turnout": null,
  "turnoutPrev": 66.6,
- "updated": "2026-11-29T21:05:00+01:00",
+ "updated": "2026-11-29T21:30:00+01:00",
  "parties": [
   {
    "name": "Frente Amplio",
    "seats": 11,
    "prev": 31,
-   "pct": null,
+   "pct": 3.8,
    "color": "#b5297a"
   },
   {
+   "name": "Adelante Andalucía",
+   "seats": 4,
+   "prev": null,
+   "pct": 1.6,
+   "color": "#3fa535"
+  },
+  {
    "name": "ERC",
-   "seats": 11,
+   "seats": 10,
    "prev": 7,
-   "pct": null,
+   "pct": 2.6,
    "color": "#f2a900"
   },
   {
    "name": "EH Bildu",
-   "seats": 8,
+   "seats": 7,
    "prev": 6,
-   "pct": null,
+   "pct": 5.1,
    "color": "#a7c520"
   },
   {
-   "name": "BNG",
-   "seats": 2,
-   "prev": 1,
-   "pct": null,
-   "color": "#76b3dd"
-  },
-  {
    "name": "PSOE",
-   "seats": 116,
+   "seats": 114,
    "prev": 121,
-   "pct": null,
+   "pct": 30.3,
    "color": "#e30613"
   },
   {
    "name": "Otros",
-   "seats": 7,
+   "seats": 20,
    "prev": null,
    "pct": null,
    "color": "#9aa0a6"
   },
   {
    "name": "PNV",
-   "seats": 4,
+   "seats": 3,
    "prev": 5,
-   "pct": null,
+   "pct": 2.9,
    "color": "#3f7a3a"
   },
   {
    "name": "Junts",
-   "seats": 6,
+   "seats": 5,
    "prev": 7,
-   "pct": null,
+   "pct": 1.4,
    "color": "#20b2a6"
   },
   {
    "name": "UPN",
-   "seats": 1,
+   "seats": 2,
    "prev": 1,
    "pct": null,
    "color": "#2a52be"
   },
   {
    "name": "PP",
-   "seats": 118,
+   "seats": 128,
    "prev": 137,
-   "pct": null,
+   "pct": 30.7,
    "color": "#1d84ce"
   },
   {
    "name": "Vox",
-   "seats": 49,
+   "seats": 46,
    "prev": 33,
-   "pct": null,
+   "pct": 14.6,
    "color": "#5ac035"
   }
  ],
- "source": "Ministerio del Interior (vía El Constitucional)",
- "sourceUrl": "https://www.elconstitucional.es/es/resultados-elecciones-generales-2026-en-directo-escrutinio-29n-hoy_98_126.html",
- "siteUpdated": "2026-11-29T21:10:00+01:00"
+ "source": "Ministerio del Interior (vía elDiario.es y 29n.voto)",
+ "sourceUrl": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html",
+ "siteUpdated": "2026-11-29T21:35:00+01:00"
 }
