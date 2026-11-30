@@ -605,7 +605,37 @@
    "ccaa": "Comunidad Valenciana",
    "seats2023": 5,
    "seats": 5,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 80.96,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 33.74,
+      "seats": 2,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#e30613"
+     },
+     {
+      "name": "Vox",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#5ac035"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "ceuta",
@@ -613,7 +643,23 @@
    "ccaa": "Ceuta",
    "seats2023": 1,
    "seats": 1,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 74.03,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 44.65,
+      "seats": 1,
+      "color": "#1d84ce"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "ciudad-real",
@@ -621,7 +667,37 @@
    "ccaa": "Castilla-La Mancha",
    "seats2023": 5,
    "seats": 5,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 81.01,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 42.62,
+      "seats": 2,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#e30613"
+     },
+     {
+      "name": "Vox",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#5ac035"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "cordoba",
@@ -629,7 +705,37 @@
    "ccaa": "Andalucía",
    "seats2023": 6,
    "seats": 6,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 80.62,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 36.78,
+      "seats": 3,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#e30613"
+     },
+     {
+      "name": "Vox",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#5ac035"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "cuenca",
@@ -637,7 +743,37 @@
    "ccaa": "Castilla-La Mancha",
    "seats2023": 3,
    "seats": 3,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 82.23,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 39.41,
+      "seats": 1,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#e30613"
+     },
+     {
+      "name": "Vox",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#5ac035"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "gipuzkoa",
@@ -645,7 +781,37 @@
    "ccaa": "País Vasco",
    "seats2023": 6,
    "seats": 6,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 79.08,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "EH Bildu",
+      "votes": null,
+      "pct": 38.57,
+      "seats": 3,
+      "color": "#a7c520"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#e30613"
+     },
+     {
+      "name": "PNV",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#3f7a3a"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "girona",
@@ -653,7 +819,51 @@
    "ccaa": "Cataluña",
    "seats2023": 6,
    "seats": 6,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 74.03,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": 28.4,
+      "seats": 2,
+      "color": "#e30613"
+     },
+     {
+      "name": "ERC",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#f2a900"
+     },
+     {
+      "name": "Junts",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#20b2a6"
+     },
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "Vox",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#5ac035"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "granada",
@@ -661,7 +871,37 @@
    "ccaa": "Andalucía",
    "seats2023": 7,
    "seats": 7,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 80.22,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 34.87,
+      "seats": 3,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#e30613"
+     },
+     {
+      "name": "Vox",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#5ac035"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "guadalajara",
@@ -669,7 +909,37 @@
    "ccaa": "Castilla-La Mancha",
    "seats2023": 3,
    "seats": 3,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 82.34,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 36.07,
+      "seats": 1,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#e30613"
+     },
+     {
+      "name": "Vox",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#5ac035"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "huelva",
@@ -677,7 +947,37 @@
    "ccaa": "Andalucía",
    "seats2023": 5,
    "seats": 5,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 77.15,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 33.99,
+      "seats": 2,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#e30613"
+     },
+     {
+      "name": "Vox",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#5ac035"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "huesca",
@@ -685,7 +985,30 @@
    "ccaa": "Aragón",
    "seats2023": 3,
    "seats": 3,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 78.67,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 37.95,
+      "seats": 2,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#e30613"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "jaen",
@@ -693,7 +1016,37 @@
    "ccaa": "Andalucía",
    "seats2023": 5,
    "seats": 5,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 81.04,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 36.38,
+      "seats": 2,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#e30613"
+     },
+     {
+      "name": "Vox",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#5ac035"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "la-rioja",
@@ -701,7 +1054,30 @@
    "ccaa": "La Rioja",
    "seats2023": 4,
    "seats": 4,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 81.99,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 39.19,
+      "seats": 2,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#e30613"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "las-palmas",
@@ -709,7 +1085,44 @@
    "ccaa": "Canarias",
    "seats2023": 8,
    "seats": 8,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 73.38,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": 28.88,
+      "seats": 3,
+      "color": "#e30613"
+     },
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "Vox",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#5ac035"
+     },
+     {
+      "name": "CC",
+      "votes": null,
+      "pct": null,
+      "seats": 1,
+      "color": "#e6c300"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "leon",
@@ -717,7 +1130,30 @@
    "ccaa": "Castilla y León",
    "seats2023": 4,
    "seats": 4,
-   "results": null
+   "results": {
+    "status": "provisional",
+    "counted": 100.0,
+    "turnout": 79.25,
+    "updated": "2026-11-30T03:12:00+01:00",
+    "parties": [
+     {
+      "name": "PP",
+      "votes": null,
+      "pct": 39.65,
+      "seats": 2,
+      "color": "#1d84ce"
+     },
+     {
+      "name": "PSOE",
+      "votes": null,
+      "pct": null,
+      "seats": 2,
+      "color": "#e30613"
+     }
+    ],
+    "source": "Escrutinio provisional del Ministerio del Interior (vía ElectoralLab)",
+    "sourceUrl": "https://electorallab.com/resultados-29n.html"
+   }
   },
   {
    "slug": "lleida",
