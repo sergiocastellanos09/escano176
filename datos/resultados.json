@@ -1,18 +1,25 @@
 {
  "status": "provisional",
  "label": "Escrutinio provisional del 29N",
- "note": "Datos del Ministerio del Interior con el 97,4 % escrutado, recogidos por medios. El PP incluye los escaños de UPN (en 2023, 137 + 1). «Otros» agrupa los escaños aún sin desglosar en la fuente. Frente Amplio figura como en el recuento de Interior, sin sus confluencias territoriales.",
- "counted": 97.4,
+ "note": "Datos del Ministerio del Interior con el 99,95 % escrutado, recogidos por medios. Frente Amplio figura como en el recuento de Interior; Compromís, que en 2023 iba dentro de Sumar, aparece por separado. El escrutinio general puede mover algún escaño ajustado.",
+ "counted": 99.95,
  "turnout": 79.6,
  "turnoutPrev": 70.4,
- "updated": "2026-11-29T23:30:00+01:00",
+ "updated": "2026-11-30T00:30:00+01:00",
  "parties": [
   {
    "name": "Frente Amplio",
    "seats": 10,
    "prev": 31,
-   "pct": 5.09,
+   "pct": null,
    "color": "#b5297a"
+  },
+  {
+   "name": "Compromís",
+   "seats": 3,
+   "prev": null,
+   "pct": 1.39,
+   "color": "#e8692c"
   },
   {
    "name": "Adelante Andalucía",
@@ -25,7 +32,7 @@
    "name": "ERC",
    "seats": 11,
    "prev": 7,
-   "pct": 3.03,
+   "pct": 3.0,
    "color": "#f2a900"
   },
   {
@@ -44,17 +51,10 @@
   },
   {
    "name": "PSOE",
-   "seats": 115,
+   "seats": 116,
    "prev": 121,
-   "pct": 28.88,
+   "pct": 28.87,
    "color": "#e30613"
-  },
-  {
-   "name": "Otros",
-   "seats": 5,
-   "prev": null,
-   "pct": null,
-   "color": "#9aa0a6"
   },
   {
    "name": "PNV",
@@ -78,21 +78,28 @@
    "color": "#e6c300"
   },
   {
+   "name": "UPN",
+   "seats": 2,
+   "prev": 1,
+   "pct": 0.41,
+   "color": "#2a52be"
+  },
+  {
    "name": "PP",
-   "seats": 133,
-   "prev": 138,
-   "pct": 32.54,
+   "seats": 132,
+   "prev": 137,
+   "pct": 32.53,
    "color": "#1d84ce"
   },
   {
    "name": "Vox",
    "seats": 52,
    "prev": 33,
-   "pct": 16.05,
+   "pct": 16.1,
    "color": "#5ac035"
   }
  ],
- "source": "Ministerio del Interior (vía DatosClaros, Diari de Tarragona y Demócrata)",
- "sourceUrl": "https://www.diaridetarragona.com/espana/276855/sigue-directo-toda-jornada-electoral-29-n-participacion-sondeos-resultados.html",
- "siteUpdated": "2026-11-29T23:50:00+01:00"
+ "source": "Ministerio del Interior (vía The Objective y Demócrata)",
+ "sourceUrl": "https://theobjective.com/espana/politica/2026-11-29/eleccions-generales-29-n-directo-urnas-gobierno/directo/",
+ "siteUpdated": "2026-11-30T01:30:00+01:00"
 }
