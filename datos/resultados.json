@@ -1,11 +1,11 @@
 {
  "status": "provisional",
  "label": "Escrutinio provisional del 29N",
- "note": "Datos del Ministerio del Interior con el 99,95 % escrutado, recogidos por medios. Frente Amplio figura como en el recuento de Interior; Compromís, que en 2023 iba dentro de Sumar, aparece por separado. El escrutinio general puede mover algún escaño ajustado.",
- "counted": 99.95,
- "turnout": 79.6,
+ "note": "Datos del Ministerio del Interior con el 99,99 % escrutado, recogidos por medios. Frente Amplio figura como en el recuento de Interior; Compromís, que en 2023 iba dentro de Sumar, aparece por separado. El escrutinio general puede mover algún escaño ajustado.",
+ "counted": 99.99,
+ "turnout": 79.52,
  "turnoutPrev": 70.4,
- "updated": "2026-11-30T00:30:00+01:00",
+ "updated": "2026-11-30T03:12:00+01:00",
  "parties": [
   {
    "name": "Frente Amplio",
@@ -101,5 +101,5 @@
  ],
  "source": "Ministerio del Interior (vía The Objective y Demócrata)",
  "sourceUrl": "https://theobjective.com/espana/politica/2026-11-29/eleccions-generales-29-n-directo-urnas-gobierno/directo/",
- "siteUpdated": "2026-11-30T01:30:00+01:00"
+ "siteUpdated": "2026-11-30T07:30:00+01:00"
 }
