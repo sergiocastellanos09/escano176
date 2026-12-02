@@ -11,6 +11,8 @@ Hace lo siguiente:
      (lo leen el pactómetro y otras páginas).
   2. Genera provincias.html y una página por provincia con resultados
      (provincias/<slug>.html) a partir de datos/provincias.json.
+  2b. Genera los artículos de análisis (articulos/<slug>.html y articulos.html) a partir
+      de datos/articulos.json, y su bloque en la portada (entre <!--ARTICULOS-->).
   3. Dibuja og.png, la imagen que se ve al compartir la web.
   4. Reescribe sitemap.xml.
 Si algo no cuadra, termina con error y no hay que publicar.
@@ -161,6 +163,7 @@ HEAD = """<!DOCTYPE html>
     <nav class="main-nav" id="main-nav" aria-label="Secciones">
       <a href="/">Portada</a>
       <a href="/#resultados">Resultados</a>
+      <a href="/articulos.html">Análisis</a>
       <a href="/calculadora-dhondt.html">Calculadora d'Hondt</a>
       <a href="/provincias.html"{cur}>Provincias</a>
     </nav>
@@ -199,12 +202,143 @@ def winner(res):
     return ps[0] if ps else None
 
 
+NUMS = {1: "uno", 2: "dos", 3: "tres", 4: "cuatro", 5: "cinco", 6: "seis", 7: "siete", 8: "ocho", 9: "nueve", 10: "diez"}
+SUMAR_FAM = {"Sumar", "Frente Amplio", "Comuns-Front Ampli", "Aramés-EU-MS (Frente Amplio)", "CHA-IU-MS-Frente Amplio", "Compromís"}
+LOCAL_PSOE = {"Cataluña": "PSC", "País Vasco": "PSE-EE", "Navarra": "PSN", "Galicia": "PSdeG"}
+ARTICLE = {"PP": "el PP", "PSOE": "el PSOE", "PNV": "el PNV", "BNG": "el BNG", "UPN-PP": "UPN-PP"}
+FAM_COLOR = {"Sumar/Frente Amplio": "#b5297a"}
+
+
+def nword(n, fem=False):
+    if n == 1:
+        return "una" if fem else "un"
+    return NUMS.get(n, str(n))
+
+
+def disp(name, ccaa):
+    if name == "PSOE" and ccaa in LOCAL_PSOE:
+        return f"{LOCAL_PSOE[ccaa]} (PSOE)"
+    if name == "UPN":
+        return "UPN-PP"
+    return name
+
+
+def family(name, slug):
+    if name in SUMAR_FAM:
+        return "Sumar/Frente Amplio"
+    if slug == "navarra" and name in ("PP", "UPN"):
+        return "UPN-PP"
+    return name
+
+
+def fam_label(f, ccaa):
+    if f == "Sumar/Frente Amplio":
+        return "el espacio de Sumar (hoy Frente Amplio y sus aliados)"
+    if f == "PSOE" and ccaa in LOCAL_PSOE:
+        return "el " + LOCAL_PSOE[ccaa]
+    return ARTICLE.get(f, f)
+
+
+def with_article(label):
+    if label in ARTICLE:
+        return ARTICLE[label]
+    if label.endswith("(PSOE)"):
+        return "el " + label
+    return label
+
+
+def cap(t):
+    return t[:1].upper() + t[1:]
+
+
+def join_es(items):
+    items = list(items)
+    if len(items) <= 1:
+        return "".join(items)
+    return ", ".join(items[:-1]) + " y " + items[-1]
+
+
+def seats_word(n):
+    return "escaño" if n == 1 else "escaños"
+
+
+def province_text(pr, nat_turnout):
+    """Párrafos propios de cada provincia, generados a partir de los datos (sin inventar nada)."""
+    res, ccaa, slug = pr["results"], pr["ccaa"], pr["slug"]
+    ps = sorted(res["parties"], key=lambda x: -(x.get("seats") or 0))
+    top = res["parties"][0]
+    reparto = join_es(f'{x["seats"]} para {with_article(disp(x["name"], ccaa))}' for x in ps if x.get("seats"))
+    extra = ""
+    if pr["seats2023"] != pr["seats"]:
+        extra = f' (uno {"más" if pr["seats"] > pr["seats2023"] else "menos"} que en 2023, por los cambios de población)'
+    p1 = (f'{pr["name"]} repartía {pr["seats"]} {seats_word(pr["seats"])} en el Congreso{extra}. '
+          f'{cap(with_article(disp(top["name"], ccaa)))} fue la fuerza más votada'
+          + (f', con el {pct(top.get("pct"))} de los votos válidos' if top.get("pct") is not None else "")
+          + f', y el reparto quedó así: {reparto}.')
+    now, before = {}, {}
+    for x in res["parties"]:
+        f = family(x["name"], slug)
+        now[f] = now.get(f, 0) + int(x.get("seats") or 0)
+    for k, v in (pr.get("prev2023") or {}).items():
+        f = family(k, slug)
+        before[f] = before.get(f, 0) + v
+    changes = []
+    for f in sorted(set(now) | set(before), key=lambda k: -(now.get(k, 0) - before.get(k, 0))):
+        a, b = now.get(f, 0), before.get(f, 0)
+        lab = fam_label(f, ccaa)
+        if a == b:
+            continue
+        if b == 0:
+            changes.append(f"{lab} entra con {nword(a)} {seats_word(a)}")
+        elif a == 0:
+            changes.append(f"{lab} se queda sin " + ("el escaño que tenía" if b == 1 else f"los {b} escaños que tenía"))
+        elif a > b:
+            changes.append(f"{lab} gana {NUMS.get(a - b, a - b)} (de {b} a {a})")
+        else:
+            changes.append(f"{lab} pierde {NUMS.get(b - a, b - a)} (de {b} a {a})")
+    gained = [f for f in now if now[f] > before.get(f, 0)]
+    lost = [f for f in before if before[f] > now.get(f, 0)]
+    if not pr.get("prev2023"):
+        p2 = ""
+    elif pr["seats"] == 1 and gained and lost:
+        p2 = f"El escaño pasa de {fam_label(lost[0], ccaa)} a {fam_label(gained[0], ccaa)} respecto a las generales de 2023."
+        p2 = p2.replace("de el ", "del ").replace("a el ", "al ")
+    elif changes:
+        p2 = "Respecto a las generales de 2023, " + join_es(changes) + "."
+        p2 = p2[0].upper() + p2[1:]
+    else:
+        p2 = "El reparto de escaños es el mismo que en las generales de 2023."
+    p3 = ""
+    t = res.get("turnout")
+    if t is not None and nat_turnout:
+        diff = round(t - nat_turnout, 1)
+        if abs(diff) < 0.5:
+            p3 = f"La participación provisional fue del {pct(t)}, en línea con la media nacional ({pct(nat_turnout)})."
+        else:
+            p3 = (f"La participación provisional fue del {pct(t)}, {str(abs(diff)).replace('.', ',')} puntos "
+                  f'{"por encima" if diff > 0 else "por debajo"} de la media nacional ({pct(nat_turnout)}).')
+    rows = ""
+    for f in sorted(set(now) | set(before), key=lambda k: (-now.get(k, 0), -before.get(k, 0))):
+        a, b = now.get(f, 0), before.get(f, 0)
+        d = a - b
+        name = "Sumar (2023) / Frente Amplio y aliados (2026)" if f == "Sumar/Frente Amplio" else disp(f, ccaa)
+        rows += (f'<tr><td>{esc(name)}</td><td class="r">{b}</td><td class="r"><b>{a}</b></td>'
+                 f'<td class="r">{("+" if d > 0 else "") + str(d) if d else "="}</td></tr>')
+    table = ('<h2>Comparación con 2023</h2><div class="scroll-x"><table><thead><tr><th>Partido</th><th class="r">2023</th>'
+             '<th class="r">2026</th><th class="r">Cambio</th></tr></thead><tbody>' + rows + '</tbody></table></div>') if pr.get("prev2023") else ""
+    return "".join(f"<p>{esc(x)}</p>" for x in (p1, p2, p3) if x), table
+
+
 def build_provinces():
     data = json.load(open(p("datos", "provincias.json"), encoding="utf-8"))
     provs = data["provinces"]
     if len(provs) != 52 or sum(x["seats"] for x in provs) != 350:
         fail("datos/provincias.json debe tener 52 circunscripciones que sumen 350 escaños")
     os.makedirs(p("provincias"), exist_ok=True)
+    try:
+        nat_turnout = json.load(open(p("datos", "resultados.json"), encoding="utf-8")).get("turnout")
+    except Exception:
+        nat_turnout = None
     pages = []
     for pr in provs:
         res = pr.get("results")
@@ -217,9 +351,10 @@ def build_provinces():
         title = f"Resultados elecciones generales 2026 en {pr['name']}"
         desc = f"Escaños y votos por partido en {pr['name']} en las elecciones generales del 29 de noviembre de 2026. Reparte {pr['seats']} diputados."
         rows = "".join(
-            f'<tr><td><i class="sw" style="background:{color(x.get("color"))}"></i> {esc(x.get("name"))}</td>'
+            f'<tr><td><i class="sw" style="background:{color(x.get("color"))}"></i> {esc(disp(x.get("name"), pr["ccaa"]))}</td>'
             f'<td class="r">{num(x["votes"]) if x.get("votes") is not None else "—"}</td><td class="r">{pct(x.get("pct"))}</td>'
             f'<td class="r"><b>{int(x.get("seats") or 0)}</b></td></tr>' for x in ps)
+        prose, cmp_table = province_text(pr, nat_turnout)
         bar = "".join(f'<i style="width:{(x.get("seats") or 0) / pr["seats"] * 100:.2f}%;background:{color(x.get("color"))}"></i>'
                       for x in ps if x.get("seats"))
         w = ps[0]
@@ -228,7 +363,7 @@ def build_provinces():
                 f'<h1>Elecciones generales 2026 en {esc(pr["name"])}</h1>'
                 f'<p class="lead">{esc(pr["name"])} elige {pr["seats"]} diputados al Congreso'
                 + (f' (en 2023 eligió {pr["seats2023"]})' if pr["seats2023"] != pr["seats"] else "")
-                + f'. {esc(w.get("name"))} es la fuerza con más escaños en la provincia.</p>'
+                + f'. {esc(cap(with_article(disp(w.get("name"), pr["ccaa"]))))} es la fuerza más votada en la provincia.</p>'
                 f'<div class="stats"><div><b>{pct(res.get("counted"))}</b><span>escrutado</span></div>'
                 f'<div><b>{pct(res.get("turnout"))}</b><span>participación</span></div>'
                 f'<div><b>{pr["seats"]}</b><span>escaños en juego</span></div></div>'
@@ -236,7 +371,10 @@ def build_provinces():
                 f'<div class="scroll-x"><table><thead><tr><th>Partido</th><th class="r">Votos</th><th class="r">%</th><th class="r">Escaños</th></tr></thead><tbody>{rows}</tbody></table></div>'
                 f'<p class="small mute">{status}. Fuente: '
                 + (f'<a href="{esc(res["sourceUrl"])}">{esc(res.get("source") or "Ministerio del Interior")}</a>' if str(res.get("sourceUrl", "")).startswith("https://") else esc(res.get("source") or "Ministerio del Interior"))
-                + (f' · actualizado {esc(res.get("updated"))}' if res.get("updated") else "") + '.</p>'
+                + (f' · datos del {fecha_larga(res["updated"])}, a las {res["updated"][11:16]}' if res.get("updated") else "") + '.</p>'
+                f'<h2>Qué ha pasado en {esc(pr["name"])}</h2>{prose}{cmp_table}'
+                '<p class="small mute">Comparación con el reparto oficial de 2023. En 2023, Compromís, los Comuns y otras fuerzas concurrieron dentro de Sumar; en 2026, la mayoría lo hacen como Frente Amplio o con sus propias siglas.</p>'
+                '<p>Resumen de todas las circunscripciones: <a href="/articulos/resultados-29n-provincia-por-provincia.html">resultados del 29N provincia por provincia</a>.</p>'
                 f'<p>¿Qué habría pasado con otros votos? Prueba la <a href="/calculadora-dhondt.html">calculadora d\'Hondt</a> o mira las sumas posibles en el <a href="/pactometro.html">pactómetro</a>.</p>')
         with open(p("provincias", pr["slug"] + ".html"), "w", encoding="utf-8") as f:
             f.write(page_head(title, desc, f"/provincias/{pr['slug']}.html") + body + FOOT)
@@ -271,6 +409,120 @@ def build_provinces():
         f.write(page_head("Escaños por provincia: elecciones generales 2026", "Diputados que elige cada provincia en las elecciones generales del 29N y resultados por circunscripción.", "/provincias.html", True) + body + FOOT)
     return pages
 
+
+
+# ---------- 2c. Artículos de análisis ----------
+MESES_L = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+LINK_RE = re.compile(r"\[([^\]]+)\]\(((?:/|https://)[^)\s]+)\)")
+
+
+def fecha_larga(iso):
+    try:
+        y, m, d = (int(x) for x in iso[:10].split("-"))
+        return f"{d} de {MESES_L[m - 1]} de {y}"
+    except Exception:
+        return esc(iso)
+
+
+def md(text):
+    """Texto plano escapado; admite enlaces [texto](/ruta) o [texto](https://...)."""
+    out, last = [], 0
+    for m in LINK_RE.finditer(text):
+        out.append(esc(text[last:m.start()]))
+        out.append(f'<a href="{esc(m.group(2))}">{esc(m.group(1))}</a>')
+        last = m.end()
+    out.append(esc(text[last:]))
+    return "".join(out)
+
+
+ART_CSS = ('<style>.art{max-width:720px}.art p,.art li{font-size:18px;line-height:1.65}.art h2{margin-top:32px}'
+           '.art .meta{color:var(--mute);font-size:14px}.art .faq{background:var(--soft);border-radius:8px;padding:14px 18px;margin:18px 0}'
+           '.alist{list-style:none;padding:0;display:grid;gap:14px}.alist li{border-bottom:1px solid var(--line);padding-bottom:14px}'
+           '.alist a{font-family:Newsreader,serif;font-size:22px;font-weight:650;text-decoration:none;color:var(--ink)}'
+           '.alist p{margin:6px 0 0;color:var(--mute)}</style>')
+
+
+def load_articles():
+    path = p("datos", "articulos.json")
+    if not os.path.exists(path):
+        return []
+    try:
+        arts = json.load(open(path, encoding="utf-8"))["articles"]
+    except Exception as e:
+        fail(f"datos/articulos.json no válido: {e}")
+    seen = set()
+    for a in arts:
+        for k in ("slug", "title", "dek", "date", "body"):
+            if not a.get(k):
+                fail(f"artículo sin {k}: {a.get('slug')}")
+        if not re.match(r"^[a-z0-9-]+$", a["slug"]) or a["slug"] in seen:
+            fail(f"slug de artículo no válido o repetido: {a['slug']}")
+        seen.add(a["slug"])
+        for src in a.get("sources", []):
+            if not str(src.get("url", "")).startswith("https://"):
+                fail(f"fuente sin https en {a['slug']}")
+    return sorted(arts, key=lambda a: a.get("updated") or a["date"], reverse=True)
+
+
+def build_articles():
+    arts = load_articles()
+    if not arts:
+        return []
+    os.makedirs(p("articulos"), exist_ok=True)
+    pages = []
+    for a in arts:
+        body = []
+        for b in a["body"]:
+            if "h" in b:
+                body.append(f'<h2>{esc(b["h"])}</h2>')
+            elif "p" in b:
+                body.append(f'<p>{md(b["p"])}</p>')
+            elif "ul" in b:
+                body.append("<ul>" + "".join(f"<li>{md(x)}</li>" for x in b["ul"]) + "</ul>")
+            elif "q" in b:
+                body.append(f'<div class="faq"><p><b>{esc(b["q"])}</b></p><p>{md(b.get("a", ""))}</p></div>')
+        srcs = "".join(f'<li><a href="{esc(x["url"])}" rel="nofollow">{esc(x.get("title") or x["url"])}</a></li>' for x in a.get("sources", []))
+        related = [x for x in arts if x["slug"] != a["slug"]][:4]
+        rel = "".join(f'<li><a href="/articulos/{x["slug"]}.html">{esc(x["title"])}</a></li>' for x in related)
+        upd = a.get("updated") or a["date"]
+        ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"][:110],
+              "description": a["dek"], "datePublished": a["date"], "dateModified": upd,
+              "mainEntityOfPage": f"{SITE}/articulos/{a['slug']}.html", "image": [f"{SITE}/og.png"],
+              "author": {"@type": "Organization", "name": "Escaño 176", "url": SITE},
+              "publisher": {"@type": "Organization", "name": "Escaño 176", "url": SITE}}
+        faqs = [b for b in a["body"] if "q" in b]
+        ld_faq = ""
+        if faqs:
+            ld_faq = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": b["q"], "acceptedAnswer": {"@type": "Answer", "text": LINK_RE.sub(r"\1", b.get("a", ""))}} for b in faqs]},
+                ensure_ascii=False).replace("</", "<\\/") + "</script>"
+        html_ = (ART_CSS + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>" + ld_faq
+                 + '<article class="art">'
+                 + f'<p class="small mute"><a href="/articulos.html">Análisis</a>' + (f' · {esc(a["tag"])}' if a.get("tag") else "") + '</p>'
+                 + f'<h1>{esc(a["title"])}</h1><p class="lead">{esc(a["dek"])}</p>'
+                 + f'<p class="meta">Publicado el {fecha_larga(a["date"])}' + (f' · Actualizado el {fecha_larga(upd)}' if upd[:10] != a["date"][:10] else "") + ' · Escaño 176</p>'
+                 + "".join(body)
+                 + (f'<h2>Fuentes</h2><ul class="small">{srcs}</ul>' if srcs else "")
+                 + '<p class="small mute">Escaño 176 es una web informativa independiente y no partidista. Si detectas un error, <a href="/contacto.html">escríbenos</a>.</p>'
+                 + (f'<h2>Más análisis</h2><ul>{rel}</ul>' if rel else "")
+                 + '</article>')
+        with open(p("articulos", a["slug"] + ".html"), "w", encoding="utf-8") as f:
+            f.write(page_head(a["title"] + " · Escaño 176", a["dek"][:158], f"/articulos/{a['slug']}.html") + html_ + FOOT)
+        pages.append(f"/articulos/{a['slug']}.html")
+    items = "".join(f'<li><a href="/articulos/{a["slug"]}.html">{esc(a["title"])}</a><p>{esc(a["dek"])}</p>'
+                    f'<p class="small">{fecha_larga(a.get("updated") or a["date"])}</p></li>' for a in arts)
+    with open(p("articulos.html"), "w", encoding="utf-8") as f:
+        f.write(page_head("Análisis y preguntas clave sobre las elecciones del 29N", "Explicaciones claras sobre los resultados del 29N, los pactos, la investidura y la actualidad política.", "/articulos.html")
+                + ART_CSS + '<h1>Análisis</h1><p class="lead">Las preguntas que más se hace la gente sobre el 29N y lo que viene después, explicadas con datos y fuentes.</p>'
+                + f'<ul class="alist">{items}</ul>' + FOOT)
+    # bloque en la portada
+    cards = "".join(f'<a class="tool-card" href="/articulos/{a["slug"]}.html"><b>{esc(a["title"])}</b><span>{esc(a["dek"][:140])}{"…" if len(a["dek"]) > 140 else ""}</span></a>' for a in arts[:6])
+    path = p("index.html")
+    s = open(path, encoding="utf-8").read()
+    s2 = re.sub(r"(<!--ARTICULOS-->).*?(<!--/ARTICULOS-->)", lambda m: m.group(1) + cards + m.group(2), s, count=1, flags=re.S)
+    if s2 != s:
+        open(path, "w", encoding="utf-8").write(s2)
+    return ["/articulos.html"] + pages
 
 # ---------- 3. Imagen para compartir ----------
 def seat_layout(n=350, rows=12, r0=0.4):
@@ -352,6 +604,7 @@ if __name__ == "__main__":
     write_results(d)
     prerender_index(d)
     pages = build_provinces()
+    arts = build_articles()
     draw_og(d)
-    write_sitemap(pages)
-    print(f"OK: resultados.json, provincias.html, {len(pages)} páginas de provincia, og.png y sitemap.xml")
+    write_sitemap(arts + pages)
+    print(f"OK: resultados.json, provincias.html, {len(pages)} páginas de provincia, {max(len(arts) - 1, 0)} artículos, og.png y sitemap.xml")
