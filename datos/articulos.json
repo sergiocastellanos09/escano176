@@ -1,10 +1,115 @@
 {
  "articles": [
   {
+   "slug": "que-es-el-caso-leire-diez",
+   "tag": "Justicia",
+   "date": "2026-12-03",
+   "updated": "2026-12-03T13:30:00+01:00",
+   "title": "¿Qué es el caso Leire Díez y por qué la UCO apunta ahora a Pedro Sánchez?",
+   "dek": "La investigación sobre la llamada fontanera del PSOE ha llegado al presidente en funciones: la Guardia Civil pide investigarle y él niega todo. Quién es Leire Díez, qué se investiga y qué puede pasar.",
+   "body": [
+    {
+     "h": "La respuesta corta"
+    },
+    {
+     "p": "El caso Leire Díez, también llamado caso fontanera o de las cloacas, es una investigación de la Audiencia Nacional, dirigida por el juez Santiago Pedraz, sobre una presunta trama para obtener información comprometedora contra guardias civiles, fiscales y jueces que investigaban causas que afectaban al PSOE, al Gobierno y al entorno de Pedro Sánchez. El 2 de diciembre de 2026, tres días después de las elecciones, la UCO de la Guardia Civil pidió por primera vez que se investigue la posible relación del propio Sánchez con esa trama. Sánchez lo niega y no está imputado."
+    },
+    {
+     "h": "Quién es Leire Díez"
+    },
+    {
+     "p": "Leire Díez es una exmilitante socialista que ocupó cargos directivos en empresas públicas, como Correos. Varios medios la apodaron la fontanera por las gestiones discretas que se le atribuyen. Pidió la baja voluntaria en el PSOE el 3 de junio de 2025. En su comparecencia en el Senado afirmó que nunca había hablado directamente con el presidente del Gobierno."
+    },
+    {
+     "h": "Qué se investiga"
+    },
+    {
+     "p": "Según el juez y la UCO, Díez habría coordinado la trama y el exsecretario de Organización del PSOE Santos Cerdán habría sido su impulsor. Entre los episodios investigados figuran una reunión de febrero de 2025 con el empresario Alejandro Hamlyn, investigado por fraude en los hidrocarburos, en la que presuntamente ofreció interceder ante la Fiscalía a cambio de información contra el teniente coronel de la UCO Antonio Balas, y los intentos de desacreditar a la jueza Beatriz Biedma, que instruyó la causa contra David Sánchez, hermano del presidente."
+    },
+    {
+     "p": "La investigación también sigue el dinero. En julio de 2026 la UCO concluyó que el PSOE había pagado 43.225 euros a Díez a través de dos intermediarios, una consultora vinculada al exdirigente Gaspar Zarrías y una sociedad del abogado Ismael Oliver, según Euronews. El Debate cifra en nueve los delitos que se le atribuyen en la causa principal, entre ellos organización criminal, cohecho, revelación de secretos y tráfico de influencias. Además, una jueza de Madrid ha admitido una querella de Vox por presuntas irregularidades en contratos de Correos y la ha citado como investigada el 9 de diciembre. Todos los investigados mantienen la presunción de inocencia."
+    },
+    {
+     "h": "Qué dice el nuevo informe sobre Sánchez"
+    },
+    {
+     "p": "El informe de la UCO, de unas 150 páginas, agrupa conversaciones y reuniones en 22 secuencias y concluye que hay indicios de que Sánchez pudo tener un papel relevante y de responsabilidad en la organización. Sitúa como punto de inflexión abril de 2024, tras la carta del presidente a la ciudadanía, y le atribuye posibles reuniones con Cerdán, Díez y el empresario Javier Pérez Dolset. Ya en junio de 2026 otro informe había identificado con Sánchez las siglas P.S. de la agenda de Díez, y en sus conversaciones ella se refería al presidente como el one."
+    },
+    {
+     "p": "Son conclusiones policiales, no hechos probados, y una parte de los indicios procede de conversaciones entre otros investigados. Sánchez sostiene que el informe no recoge ninguna conducta concreta suya ni ningún mensaje en el que haya participado."
+    },
+    {
+     "h": "Qué responde Sánchez y qué dicen los partidos"
+    },
+    {
+     "p": "Sánchez calificó de absolutamente falsas las valoraciones del informe, aseguró que nunca se reunió con las personas citadas y criticó haber sido objeto de una investigación policial sin garantías ni control. La presidenta del PSOE, Cristina Narbona, cree que la UCO le señala sin pruebas, y el ministro del Interior en funciones, Fernando Grande-Marlaska, ha dicho esperar que la investigación haya estado dirigida por la Fiscalía o el juez y no por la UCO de forma autónoma."
+    },
+    {
+     "p": "En el PP, la portavoz en el Congreso, Ester Muñoz, ha pedido respeto para la Guardia Civil y sostiene que conocer el informe después de las elecciones desmonta la tesis de una persecución judicial. Vox ha anunciado que ampliará su querella para que se investigue a Sánchez."
+    },
+    {
+     "h": "Qué puede pasar ahora"
+    },
+    {
+     "p": "El juez Pedraz ha pedido a la Fiscalía Anticorrupción que se pronuncie sobre la posible participación de una persona aforada. Mientras Sánchez sea presidente en funciones, solo el Tribunal Supremo podría investigarle, así que el juez tendría que dirigirse a ese tribunal si apreciara indicios suficientes. Cuando deje la Moncloa, sin escaño, perderá el aforamiento salvo que entre en el Consejo de Estado. Lo explicamos en [¿puede Pedro Sánchez ir a la cárcel?](/articulos/puede-pedro-sanchez-ir-a-la-carcel.html)."
+    },
+    {
+     "q": "¿Está imputado Pedro Sánchez en el caso Leire?",
+     "a": "No. La UCO ha pedido que se le investigue, pero la decisión corresponde a los jueces y antes debe informar la Fiscalía Anticorrupción."
+    },
+    {
+     "q": "¿Por qué llaman fontanera a Leire Díez?",
+     "a": "Es un apodo periodístico para quien hace trabajos discretos para tapar fugas; se popularizó por el caso Watergate en Estados Unidos."
+    },
+    {
+     "q": "¿Quién investiga el caso?",
+     "a": "El juez Santiago Pedraz, de la Audiencia Nacional, con informes de la Unidad Central Operativa (UCO) de la Guardia Civil."
+    }
+   ],
+   "sources": [
+    {
+     "title": "El Debate: los delitos que se atribuyen a Leire Díez",
+     "url": "https://www.eldebate.com/espana/20261128/estrecha-cerco-sobre-leire-diez-estos-son-todos-delitos-le-imputan-fontanera_485467.html"
+    },
+    {
+     "title": "Euronews: la UCO confirma pagos del PSOE a Leire Díez",
+     "url": "https://es.euronews.com/my-europe/2026/07/14/caso-leire-diez-la-uco-confirma-pagos-del-psoe-por-valor-de-43225-euros-a-traves-de-interm"
+    },
+    {
+     "title": "Euronews: la UCO concluye que las siglas P.S. pertenecen a Pedro Sánchez",
+     "url": "https://es.euronews.com/2026/06/15/caso-leire-diez-la-uco-concluye-que-las-siglas-ps-pertenecen-a-pedro-sanchez"
+    },
+    {
+     "title": "Segre: la UCO pide investigar a Sánchez",
+     "url": "https://www.segre.com/es/nacional-internacional/261203/uco-pide-investigar-sanchez-papel-relevante-organizacion-cloacas_1419359.html"
+    },
+    {
+     "title": "elDiario.es: Sánchez niega haberse reunido con Leire Díez",
+     "url": "https://eldiario.es/politica/sanchez-recalca-reunio-leire-diez-informe-uco-apunta-tranquilo_1_13712255.html"
+    },
+    {
+     "title": "Infobae / EFE: Narbona cree que la UCO señala a Sánchez sin pruebas",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/03/narbona-da-por-hecho-que-sanchez-no-sabia-lo-que-hacia-leire-diez-y-reprocha-que-la-uco-le-senala-sin-pruebas/"
+    },
+    {
+     "title": "Infobae / EFE: el PP pide respeto para la UCO",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/03/el-pp-pide-respeto-para-la-uco-y-rechaza-que-se-trate-de-un-caso-de-persecucion-judicial/"
+    },
+    {
+     "title": "Vozpópuli: reacciones al informe de la UCO, en directo",
+     "url": "https://www.vozpopuli.com/espana/politica/informe-de-la-uco-sobre-sanchez-en-directo-reacciones-en-el-psoe-pp-y-vox.html"
+    },
+    {
+     "title": "Alcalá Hoy: la UCO pide investigar a Sánchez",
+     "url": "https://www.alcalahoy.es/2026/12/02/la-uco-pide-investigar-a-sanchez-en-plena-negociacion-entre-pp-y-vox/"
+    }
+   ]
+  },
+  {
    "slug": "puede-pedro-sanchez-ir-a-la-carcel",
    "tag": "Justicia",
    "date": "2026-12-02",
-   "updated": "2026-12-03T01:30:00+01:00",
+   "updated": "2026-12-03T13:30:00+01:00",
    "title": "¿Puede Pedro Sánchez ir a la cárcel? El informe de la UCO, el aforamiento y las causas abiertas",
    "dek": "La UCO ha pedido investigar a Sánchez por el caso Leire Díez, pero no está imputado: el juez ha consultado a Anticorrupción y, mientras sea presidente en funciones, solo el Supremo podría investigarle. Esto es lo que hay realmente sobre la mesa.",
    "body": [
@@ -18,7 +123,7 @@
      "h": "Qué dice el informe de la UCO"
     },
     {
-     "p": "La Unidad Central Operativa de la Guardia Civil ha remitido al juez de la Audiencia Nacional Santiago Pedraz un informe de 156 páginas que agrupa conversaciones y reuniones en 22 secuencias de hechos. Según la información publicada por EFE, Infobae y El Nacional, los agentes ven indicios de que Sánchez pudo tener un papel relevante y de responsabilidad en la presunta organización que, según la investigación, buscaba obtener información contra jueces, fiscales y guardias civiles que investigaban causas que afectaban al PSOE y al Gobierno."
+     "p": "La Unidad Central Operativa de la Guardia Civil ha remitido al juez de la Audiencia Nacional Santiago Pedraz un informe de 156 páginas que agrupa conversaciones y reuniones en 22 secuencias de hechos. Según la información publicada por EFE, Infobae y El Nacional, los agentes ven indicios de que Sánchez pudo tener un papel relevante y de responsabilidad en la presunta organización que, según la investigación, buscaba obtener información contra jueces, fiscales y guardias civiles que investigaban causas que afectaban al PSOE y al Gobierno. Qué es esta causa y quién es quién lo contamos en [¿qué es el caso Leire Díez?](/articulos/que-es-el-caso-leire-diez.html)."
     },
     {
      "p": "El informe sitúa como punto de inflexión abril de 2024, tras la carta de Sánchez a la ciudadanía, y describe posibles reuniones con Santos Cerdán, Leire Díez y el empresario Javier Pérez Dolset, que la UCO infiere, entre otros elementos, de conversaciones intervenidas a otros investigados. Son conclusiones de los investigadores que el juez y las partes deberán valorar; no son hechos probados."
@@ -441,7 +546,7 @@
    "slug": "entrara-vox-en-el-gobierno-de-feijoo",
    "tag": "Pactos",
    "date": "2026-12-02",
-   "updated": "2026-12-02T13:30:00+01:00",
+   "updated": "2026-12-03T13:30:00+01:00",
    "title": "¿Entrará Vox en el Gobierno de Feijóo? Lo que se sabe de la negociación y los ministerios",
    "dek": "PP y Vox suman mayoría absoluta, pero aún no han decidido si gobernarán juntos. Estos son los ministerios que el PP no quiere ceder, las exigencias de Vox y los plazos que manejan.",
    "body": [
@@ -449,7 +554,7 @@
      "h": "La respuesta corta"
     },
     {
-     "p": "Todavía no está decidido. PP (132 escaños), UPN (2) y Vox (52) suman 186 diputados, diez por encima de la mayoría absoluta, así que Feijóo necesita a Vox para ser investido en la primera votación. Lo que no se ha cerrado es la fórmula: un Gobierno de coalición con ministros de Vox o un Gobierno solo del PP con apoyo externo de Vox. A 2 de diciembre no hay ningún acuerdo anunciado y, según Vox, Feijóo y Abascal ni siquiera se han reunido aún en persona."
+     "p": "Todavía no está decidido. PP (132 escaños), UPN (2) y Vox (52) suman 186 diputados, diez por encima de la mayoría absoluta, así que Feijóo necesita a Vox para ser investido en la primera votación. Lo que no se ha cerrado es la fórmula: un Gobierno de coalición con ministros de Vox o un Gobierno solo del PP con apoyo externo de Vox. Feijóo y Abascal se reunieron por primera vez el miércoles 2 de diciembre, pero no han anunciado ningún acuerdo."
     },
     {
      "h": "Qué dice el PP"
@@ -473,7 +578,7 @@
      "h": "Quién negocia"
     },
     {
-     "p": "Según Estrella Digital, por el PP negociarán el secretario general, Miguel Tellado, y la jefa de gabinete de Feijóo, Marta Varela; por Vox, Montserrat Lluis y Kiko Méndez-Monasterio. Feijóo y Abascal abrirán personalmente las conversaciones."
+     "p": "Feijóo y Abascal mantuvieron su primer encuentro presencial el miércoles 2 de diciembre en un hotel de Madrid. Según el comunicado idéntico que difundieron ambos partidos, acordaron crear un equipo negociador reducido por cada parte para trabajar primero el programa del nuevo Gobierno, mantener las conversaciones con la máxima discreción y hacer públicos los acuerdos cuando terminen, sin cláusulas ocultas. Los equipos se designarán esta misma semana. Según Estrella Digital, por el PP podrían negociar el secretario general, Miguel Tellado, y la jefa de gabinete de Feijóo, Marta Varela; por Vox, Montserrat Lluis y Kiko Méndez-Monasterio, nombres que los partidos no han confirmado."
     },
     {
      "h": "Plazos"
@@ -485,7 +590,7 @@
      "h": "¿Hay alternativa sin Vox?"
     },
     {
-     "p": "El PNV ha propuesto que el PSOE se abstenga para que Feijóo pueda gobernar sin Vox, pero los socialistas lo descartan por ahora y Abascal ha advertido contra esa vía. Con 134 diputados, PP y UPN no pueden sacar adelante la investidura solos. Puedes probar todas las combinaciones en el [pactómetro](/pactometro.html)."
+     "p": "El PNV y el líder de Junts, Carles Puigdemont, han propuesto que el PSOE se abstenga para que Feijóo pueda gobernar sin Vox, pero los socialistas lo descartan por ahora y Abascal ha advertido contra esa vía. Con 134 diputados, PP y UPN no pueden sacar adelante la investidura solos. Puedes probar todas las combinaciones en el [pactómetro](/pactometro.html)."
     },
     {
      "q": "¿Cuántos ministros tendría Vox?",
@@ -497,6 +602,14 @@
     }
    ],
    "sources": [
+    {
+     "title": "Infobae / EFE: Feijóo y Abascal mantienen una primera reunión",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/03/feijoo-y-abascal-mantienen-una-primera-reunion-para-la-formacion-de-un-nuevo-gobierno/"
+    },
+    {
+     "title": "El Independiente: la primera reunión se centró en los equipos negociadores",
+     "url": "https://elindependiente.com/espana/2026/12/03/feijoo-y-abascal-tuvieron-ayer-su-primera-reunion-para-formar-gobierno"
+    },
     {
      "title": "El Nacional: los cinco ministerios innegociables para el PP",
      "url": "https://www.elnacional.cat/es/politica/cinco-ministerios-innegociables-pp-en-sus-conversaciones-con-vox_1734377_102.html"
