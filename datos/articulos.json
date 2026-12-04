@@ -501,7 +501,7 @@
    "slug": "resultados-29n-provincia-por-provincia",
    "tag": "Resultados",
    "date": "2026-12-02",
-   "updated": "2026-12-02T09:00:00+01:00",
+   "updated": "2026-12-04T01:30:00+01:00",
    "title": "Resultados del 29N provincia por provincia: dónde ganó cada partido",
    "dek": "El PP fue el más votado en 40 de las 52 circunscripciones, el PSOE en 11 y EH Bildu en Gipuzkoa. Vox gana un escaño en 19 provincias y el espacio de Sumar desaparece en 13.",
    "body": [
@@ -552,6 +552,12 @@
     },
     {
      "p": "[A Coruña](/provincias/a-coruna.html) · [Albacete](/provincias/albacete.html) · [Alicante](/provincias/alicante.html) · [Almería](/provincias/almeria.html) · [Asturias](/provincias/asturias.html) · [Badajoz](/provincias/badajoz.html) · [Baleares](/provincias/baleares.html) · [Barcelona](/provincias/barcelona.html) · [Bizkaia](/provincias/bizkaia.html) · [Burgos](/provincias/burgos.html) · [Cantabria](/provincias/cantabria.html) · [Castellón](/provincias/castellon.html) · [Ceuta](/provincias/ceuta.html) · [Ciudad Real](/provincias/ciudad-real.html) · [Cuenca](/provincias/cuenca.html) · [Cáceres](/provincias/caceres.html) · [Cádiz](/provincias/cadiz.html) · [Córdoba](/provincias/cordoba.html) · [Gipuzkoa](/provincias/gipuzkoa.html) · [Girona](/provincias/girona.html) · [Granada](/provincias/granada.html) · [Guadalajara](/provincias/guadalajara.html) · [Huelva](/provincias/huelva.html) · [Huesca](/provincias/huesca.html) · [Jaén](/provincias/jaen.html) · [La Rioja](/provincias/la-rioja.html) · [Las Palmas](/provincias/las-palmas.html) · [León](/provincias/leon.html) · [Lleida](/provincias/lleida.html) · [Lugo](/provincias/lugo.html) · [Madrid](/provincias/madrid.html) · [Melilla](/provincias/melilla.html) · [Murcia](/provincias/murcia.html) · [Málaga](/provincias/malaga.html) · [Navarra](/provincias/navarra.html) · [Ourense](/provincias/ourense.html) · [Palencia](/provincias/palencia.html) · [Pontevedra](/provincias/pontevedra.html) · [Salamanca](/provincias/salamanca.html) · [Santa Cruz de Tenerife](/provincias/santa-cruz-de-tenerife.html) · [Segovia](/provincias/segovia.html) · [Sevilla](/provincias/sevilla.html) · [Soria](/provincias/soria.html) · [Tarragona](/provincias/tarragona.html) · [Teruel](/provincias/teruel.html) · [Toledo](/provincias/toledo.html) · [Valencia](/provincias/valencia.html) · [Valladolid](/provincias/valladolid.html) · [Zamora](/provincias/zamora.html) · [Zaragoza](/provincias/zaragoza.html) · [Álava](/provincias/alava.html) · [Ávila](/provincias/avila.html)"
+    },
+    {
+     "h": "Los escaños que aún pueden cambiar"
+    },
+    {
+     "p": "Estos datos son del escrutinio provisional. Entre el 4 y el 7 de diciembre las juntas electorales provinciales suman el voto de los residentes en el extranjero (CERA). Según Qué!, cuatro escaños se deciden por menos de mil votos: en Asturias el PSOE aventaja a Frente Amplio por 121 votos; en Almería y Cuenca, Vox supera al PP por 492 y 660 votos; y en Burgos el PSOE saca 872 a Vox. Solo el de Burgos cambiaría de bloque, y ninguno pone en riesgo la mayoría de PP y Vox. Actualizaremos el reparto con el resultado oficial."
     }
    ],
    "sources": [
@@ -566,6 +572,10 @@
     {
      "title": "El Debate: el voto exterior y los escaños ajustados",
      "url": "https://www.eldebate.com/espana/20261130/voto-cera-cuando-cuenta-como-puede-cambiar-escanos-29n-cns_486657.html"
+    },
+    {
+     "title": "Qué!: cuatro escaños se deciden en el escrutinio del voto CERA",
+     "url": "https://www.que.es/2026/12/03/voto-cera-escrutinio-congreso/"
     }
    ]
   },
