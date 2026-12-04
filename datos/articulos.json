@@ -1,6 +1,110 @@
 {
  "articles": [
   {
+   "slug": "quien-sera-el-sucesor-de-pedro-sanchez-en-el-psoe",
+   "tag": "PSOE",
+   "date": "2026-12-04",
+   "updated": "2026-12-04T13:30:00+01:00",
+   "title": "¿Quién será el sucesor de Pedro Sánchez en el PSOE? Nombres, plazos y cómo se elegirá",
+   "dek": "No hay ningún candidato declarado. Una gestora presidida por Francina Armengol dirigirá el partido y decidirá cuándo se celebran las primarias. Estos son los nombres que circulan y lo que se sabe de cada uno.",
+   "body": [
+    {
+     "h": "La respuesta corta"
+    },
+    {
+     "p": "Hoy nadie lo sabe. Pedro Sánchez dimitió como secretario general el 30 de noviembre, tras perder las elecciones del 29N, y no ha designado heredero. Ningún dirigente ha anunciado oficialmente su candidatura y el partido todavía no ha fijado la fecha de las primarias ni del congreso extraordinario que elegirá al nuevo líder. Lo que sí está decidido es quién manda mientras tanto: una gestora presidida por Francina Armengol."
+    },
+    {
+     "h": "Cómo se elegirá al nuevo líder"
+    },
+    {
+     "p": "Desde 2014 el secretario general del PSOE se elige en primarias, por voto directo de la militancia, y un congreso federal ratifica después la nueva dirección. Antes, el comité federal de este sábado, 5 de diciembre, debe aprobar la gestora: 21 miembros, con Armengol como presidenta, la secretaria de Organización saliente, Rebeca Torró, como coordinadora y un representante de cada federación. Armengol se ha comprometido a mantener la neutralidad en la sucesión."
+    },
+    {
+     "p": "El calendario es el principal punto de discusión. El comité federal no fijará la fecha del congreso: la decidirá más adelante la propia gestora, cuyo mandato podría durar entre tres y nueve meses. Algunas federaciones quieren primarias antes del verano y otras prefieren esperar a que pasen las elecciones municipales y autonómicas de mayo de 2027."
+    },
+    {
+     "h": "Los nombres que circulan"
+    },
+    {
+     "p": "Los medios manejan una lista amplia, pero son quinielas, no candidaturas:"
+    },
+    {
+     "ul": [
+      "Emiliano García-Page, presidente de Castilla-La Mancha con mayoría absoluta. Es de los pocos barones que han discrepado públicamente de Sánchez; niega estar preparando la sucesión y no ha anunciado nada.",
+      "Salvador Illa, presidente de la Generalitat y primer secretario del PSC. Ha mantenido su lealtad a Sánchez y, según El Folio, ha descartado dejar Cataluña para optar al liderazgo federal.",
+      "Félix Bolaños, ministro en funciones y uno de los dirigentes más cercanos a Sánchez. Se le ve como la opción de continuidad, pero no ha dicho si se presentará.",
+      "Margarita Robles, ministra de Defensa en funciones, citada como posible primera mujer al frente del partido.",
+      "María Jesús Montero, vicesecretaria general y líder del PSOE andaluz. Según El Español, seguirá al frente del PSOE-A y se queda fuera de las primarias y de la gestora.",
+      "Patxi López, portavoz en el Congreso, y Adrián Barbón, presidente de Asturias, aparecen también en las listas de posibles relevos.",
+      "Una generación más joven, con nombres como el secretario general del PSOE extremeño, Álvaro Sánchez Cotrina. Otros antiguos aspirantes, como Eduardo Madina o Juan Lobato, no han anunciado candidatura."
+     ]
+    },
+    {
+     "p": "Otros dirigentes, como Óscar López o Diana Morant, serán candidatos en sus comunidades en 2027, lo que hace menos probable que den ahora el salto a la secretaría general."
+    },
+    {
+     "h": "Por qué importa quién sea"
+    },
+    {
+     "p": "Quien gane las primarias será, salvo sorpresa, el líder de la oposición frente al previsible Gobierno de Alberto Núñez Feijóo y el candidato socialista en las próximas generales. También tendrá que fijar la posición del partido ante la investidura: la presidenta del PSOE, Cristina Narbona, ha descartado por ahora la abstención que piden el PNV y Junts para que Vox no entre en el Gobierno."
+    },
+    {
+     "p": "Mientras no haya nuevo secretario general, la portavocía en el Congreso y las decisiones del día a día dependerán de la gestora. Actualizaremos este artículo cuando alguien anuncie su candidatura o se conozca el calendario."
+    },
+    {
+     "q": "¿Quién dirige ahora el PSOE?",
+     "a": "Hasta el comité federal del 5 de diciembre, la Ejecutiva saliente. Después, una gestora de 21 miembros presidida por Francina Armengol."
+    },
+    {
+     "q": "¿Cuándo serán las primarias del PSOE?",
+     "a": "No hay fecha. La fijará la gestora; unas federaciones quieren que sean antes del verano de 2027 y otras después de las elecciones autonómicas y municipales de mayo."
+    },
+    {
+     "q": "¿Puede volver Pedro Sánchez?",
+     "a": "Ha dimitido como secretario general y ha renunciado a su escaño. No ha dicho que vaya a presentarse a las primarias."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Demócrata: Sánchez se marcha sin heredero y se abren las quinielas",
+     "url": "https://www.democrata.es/elecciones-generales-espana/sucesion-en-psoe-sanchez-se-marcha-sin-heredero-se-abren-quinielas-sobre-su-relevo/"
+    },
+    {
+     "title": "El Folio: los posibles sucesores de Sánchez",
+     "url": "https://elfolio.es/sucesores-de-pedro-sanchez-en-el-psoe-tras-el-29n/"
+    },
+    {
+     "title": "El Constitucional: quién sustituye a Sánchez, gestora y primarias",
+     "url": "https://www.elconstitucional.es/es/ecm/encuentra/quien-sustituye-pedro-sanchez-frente-psoe-gestora-plazos-como-se-elegira-nuevo-lider_10964_102.html"
+    },
+    {
+     "title": "El Dínamo: las candidatas para suceder a Sánchez",
+     "url": "https://www.eldinamo.cl/mundo/2026/12/01/quienes-son-las-candidatas-para-suceder-a-pedro-sanchez-a-la-cabeza-del-psoe-tras-la-debacle-electoral/"
+    },
+    {
+     "title": "El Progreso: Patxi López, Barbón y Lastra, en las quinielas",
+     "url": "https://www.elprogreso.es/elecciones-generales-29n/borja-sanjuan-sucesor-pedro-sanchez-psoe/202612020959062018111.html"
+    },
+    {
+     "title": "El Español: Montero sigue al frente del PSOE-A",
+     "url": "https://www.elespanol.com/espana/politica/20261202/armengol-acepta-presidir-comision-gestora-psoe-elija-nuevo-secretario-general-partido/1003744481754_0.html"
+    },
+    {
+     "title": "Qué!: el comité federal no fijará la fecha del congreso",
+     "url": "https://www.que.es/2026/12/03/gestora-psoe-armengol-sucesion/"
+    },
+    {
+     "title": "Diario Siglo XXI / Europa Press: la gestora tendrá un mandato de entre tres y nueve meses",
+     "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261203143935/gestora-psoe-reunira-proximo-miercoles-tendra-mandato-amplio-entre-tres-nueve-meses"
+    },
+    {
+     "title": "Moncloa.com: gestora de 21 miembros",
+     "url": "https://www.moncloa.com/2026/12/03/barones-psoe-congreso-federal-ferraz-3480225"
+    }
+   ]
+  },
+  {
    "slug": "que-es-el-caso-leire-diez",
    "tag": "Justicia",
    "date": "2026-12-03",
@@ -263,7 +367,7 @@
    "slug": "por-que-ha-dimitido-pedro-sanchez",
    "tag": "PSOE",
    "date": "2026-12-02",
-   "updated": "2026-12-03T19:30:00+01:00",
+   "updated": "2026-12-04T13:30:00+01:00",
    "title": "Por qué ha dimitido Pedro Sánchez y qué pasa ahora en el PSOE",
    "dek": "Sánchez deja la secretaría general tras la derrota del 29N y renuncia a su escaño y a la Internacional Socialista. Francina Armengol presidirá la gestora que dirigirá el PSOE hasta que se elija a su sucesor.",
    "body": [
@@ -313,6 +417,9 @@
     {
      "q": "¿Quién manda ahora en el PSOE?",
      "a": "Hasta el comité federal del sábado, la Ejecutiva saliente; después, la gestora presidida por Francina Armengol, hasta que las primarias y un congreso extraordinario elijan al nuevo secretario general."
+    },
+    {
+     "p": "Quién puede sucederle y cuándo se votará lo explicamos en [¿quién será el sucesor de Pedro Sánchez en el PSOE?](/articulos/quien-sera-el-sucesor-de-pedro-sanchez-en-el-psoe.html)."
     }
    ],
    "sources": [
